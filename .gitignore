@@ -1,0 +1,8 @@
+.env
+*.key
+*.pem
+*.crt
+*.bak
+pki/
+__pycache__/
+.venv/
